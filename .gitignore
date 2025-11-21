@@ -1,0 +1,19 @@
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+
+# Test Results
+[Tt]est[Rr]esult*/
+TestResult.xml
+TestData/
+
+# User files
+*.user
+*.suo
